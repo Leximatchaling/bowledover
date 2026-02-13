@@ -1,0 +1,188 @@
+	body {
+			margin: 0;
+			height: 100vh;
+			background-image: url('acaii.jpg');
+			background-size: cover;
+			background-repeat: repeat;
+			background-position: center;
+			font-family: Times New Roman;
+		}
+		
+			ul {
+			list-style-type: none;
+			margin: 0;
+			padding: 0;
+			overflow: hidden;
+			background-color: rgba(153, 51, 102, 0.5);
+			font-size: 20px;
+		}
+
+			ul li {
+			float: left;
+		}
+
+			ul li a {
+			display: block;
+			color: white;
+			text-align: center;
+			padding: 14px 16px;
+			text-decoration: none;
+			transition: all 0.3s ease;
+		}
+
+			ul li a:hover {
+			background-color: #993366;
+			border-radius: 10px;
+			transform: scale(1.05);
+		}
+		
+			ul li a.active {
+			background-color: #993366;
+			border-radius: 10px;
+		}
+		
+			.box{
+			margin-top: 3%;
+			margin-left:auto;
+			margin-right: auto;
+			border-radius: 15px;
+			width: 700px;
+			border:1px solid;
+			padding: 20px;
+			border-color:  rgba(210, 121, 166, 0.5);
+			background-color: rgba(210, 121, 166, 0.5);	
+			box-shadow: 10px 10px 5px  #cc6699;
+			text-align: center;
+		}
+
+			img {
+			width: 100%;
+			height:100%;
+			border-radius: 10%;
+		}
+		
+			.img {
+			width: 100%;
+			height:100%;
+			border-radius: 10%;
+			opacity: 50%;
+		}
+	
+		
+			.card {
+			width: 300px;
+			height: 350px;
+			margin: 0.5rem;
+			perspective: 1000px;
+			cursor: pointer;
+		}
+
+			.card-inner {
+			width: 100%;
+			height: 100%;
+			transition: transform 0.6s;
+			transform-style: preserve-3d;
+		}
+
+			.card:hover .card-inner {
+			transform: rotateY(180deg);
+		}
+
+			.card-front,
+			.card-back {
+			position: absolute;
+			inset: 0; 
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			border: rgba(153, 51, 102, 1) solid 2px;
+			border-radius: 10%;
+			backface-visibility: hidden;
+		}
+
+			.cards-container {
+			  display: grid;
+			  grid-template-columns: repeat(3, 1fr);
+			  gap: 1rem;
+			  justify-items: center;
+		}
+
+			.card-back {
+			  position: absolute;
+			  transform: rotateY(180deg);
+		}
+
+			.card-info {
+			  position: absolute;
+			  bottom: 20px;
+			  left: 50%;
+			  transform: translateX(-50%);
+			  text-align: center;
+			  color: pink;
+			  background-color: rgba(0,0,0,0.5);
+			  padding: 10px;
+			  border-radius: 8px;
+			  width: 80%;
+		}
+
+			.card-info h2 {
+			  margin: 0;
+			  font-size: 20px;
+			  font-weight: bold;
+		}
+
+			.card-info p {
+			  margin: 5px 0;
+			  font-size: 16px;
+		}
+
+			.card-info .price {
+			  font-size: 18px;
+			  font-weight: bold;
+			  color: pink;
+		}
+			.right {
+			text-align: right;
+			color: #f9efeb;
+			text-shadow: 
+			0 0 5px #862d59, 
+			0 0 10px #862d59, 
+			0 0 20px #862d59,
+			0 0 40px #862d59;
+		}
+		
+		 .floating {
+            margin:auto;
+            animation: float 3s ease-in-out infinite;
+			text-align: center;
+        }
+
+        @keyframes float {
+            0% {
+               transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+		
+			.glow-text { 
+			color: #f9efeb;
+			text-shadow: 
+			0 0 5px #862d59, 
+			0 0 10px #862d59, 
+			0 0 20px #862d59,
+			0 0 40px #862d59;
+		}
+		
+			.head {
+			  text-align: center;
+			  margin-top: 5%;
+			  color: white;
+			  text-shadow: 0 0 10px #862d59;
+		}
